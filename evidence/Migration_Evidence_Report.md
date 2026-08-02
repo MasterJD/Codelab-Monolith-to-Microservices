@@ -72,6 +72,8 @@ kind load docker-image monolith:1.0.0 --name fancy-cluster
 
 Docker build output — ![docker build monolith](05_docker_build_monolith.png)
 
+Docker build logs for the extracted microservices — ![docker builds](17_docker_builds.png)
+
 Checking the image is loaded into the kind node — ![kind load docker-image](06_docker_load.png)
 
 ### 4.2 Deploy and expose the service
@@ -339,6 +341,7 @@ this pattern is handled very differently:
 | `14_orders_mircroservice_running.png` | Orders microservice running after reroute |
 | `15_running_microservices.png` | Final `kubectl get all` — orders, products, frontend only (monolith gone) |
 | `16_docker_images.png` | `docker images` — locally built images (`monolith:1.0.0–3.0.0`, `orders:1.0.0`, `products:1.0.0`, `frontend:1.0.0`) |
+| `17_docker_builds.png` | `docker build` logs — container images built locally for the microservices |
 
 ---
 
