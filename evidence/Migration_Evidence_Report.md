@@ -19,6 +19,10 @@ At the end of the exercise, `kubectl get all` showed exactly **three running Dep
 (orders, products, frontend)**, **three Services**, and **zero monolith resources**,
 matching the expected result in Section 5 of the lab guide.
 
+All images were built and loaded locally without a registry (`monolith:1.0.0–3.0.0`,
+`orders:1.0.0`, `products:1.0.0`, `frontend:1.0.0`):
+![Local Docker images](16_docker_images.png)
+
 ---
 
 ## 2. Prerequisites & Sanity Check
@@ -334,6 +338,7 @@ this pattern is handled very differently:
 | `13_products_mircroservice_running.png` | `http://localhost:8082/api/products` — product names with `MS -` prefix |
 | `14_orders_mircroservice_running.png` | Orders microservice running after reroute |
 | `15_running_microservices.png` | Final `kubectl get all` — orders, products, frontend only (monolith gone) |
+| `16_docker_images.png` | `docker images` — locally built images (`monolith:1.0.0–3.0.0`, `orders:1.0.0`, `products:1.0.0`, `frontend:1.0.0`) |
 
 ---
 
